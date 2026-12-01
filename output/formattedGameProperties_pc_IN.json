@@ -143,17 +143,6 @@
     }
   },
   {
-    "productTitle": "Aliens: Dark Descent (Windows)",
-    "productId": "9N1M64W9XZQ7",
-    "releaseDate": "2024-11-27",
-    "pricing": {
-      "currencyCode": "INR",
-      "ListPrice": 569.7,
-      "MSRP": 1899,
-      "WholesalePrice": 398.79
-    }
-  },
-  {
     "productTitle": "Among Us",
     "productId": "9NG07QJNK38J",
     "releaseDate": "2021-12-14",
@@ -536,17 +525,6 @@
       "ListPrice": 824,
       "MSRP": 824,
       "WholesalePrice": 576.8
-    }
-  },
-  {
-    "productTitle": "Banishers: Ghosts of New Eden",
-    "productId": "9NKFS43DLFFL",
-    "releaseDate": "2024-02-13",
-    "pricing": {
-      "currencyCode": "INR",
-      "ListPrice": 1099.75,
-      "MSRP": 4399,
-      "WholesalePrice": 769.82
     }
   },
   {
@@ -1474,17 +1452,6 @@
     }
   },
   {
-    "productTitle": "DreamWorks Gabby’s Dollhouse: Ready to Party",
-    "productId": "9NFQ1XMXDLN6",
-    "releaseDate": "2025-09-18",
-    "pricing": {
-      "currencyCode": "INR",
-      "ListPrice": 2174,
-      "MSRP": 2174,
-      "WholesalePrice": 1521.8
-    }
-  },
-  {
     "productTitle": "DREDGE",
     "productId": "9MSVVM5NS9L6",
     "releaseDate": "2023-03-29",
@@ -2123,17 +2090,6 @@
     }
   },
   {
-    "productTitle": "Generation Zero®",
-    "productId": "C20WW4W29FQ1",
-    "releaseDate": "2019-03-26",
-    "pricing": {
-      "currencyCode": "INR",
-      "ListPrice": 2249,
-      "MSRP": 2249,
-      "WholesalePrice": 1574.3
-    }
-  },
-  {
     "productTitle": "Genesis Noir: Windows Edition",
     "productId": "9MWGGC7JH35B",
     "releaseDate": "2021-03-26",
@@ -2351,6 +2307,17 @@
       "ListPrice": 874.75,
       "MSRP": 3499,
       "WholesalePrice": 518.92
+    }
+  },
+  {
+    "productTitle": "Hela: of Mice & Magic",
+    "productId": "9NMBDPRKK1XF",
+    "releaseDate": "2026-12-01",
+    "pricing": {
+      "currencyCode": "INR",
+      "ListPrice": 1911.65,
+      "MSRP": 2249,
+      "WholesalePrice": 1338.16
     }
   },
   {
@@ -2692,17 +2659,6 @@
       "ListPrice": 719,
       "MSRP": 719,
       "WholesalePrice": 503.31
-    }
-  },
-  {
-    "productTitle": "KILL IT WITH FIRE! 2",
-    "productId": "9MXHL3TT792F",
-    "releaseDate": "2025-11-25",
-    "pricing": {
-      "currencyCode": "INR",
-      "ListPrice": 1119,
-      "MSRP": 1119,
-      "WholesalePrice": 783.31
     }
   },
   {
@@ -3209,17 +3165,6 @@
       "ListPrice": 614,
       "MSRP": 614,
       "WholesalePrice": 429.81
-    }
-  },
-  {
-    "productTitle": "Moving Out 2",
-    "productId": "9P88K6NQW12H",
-    "releaseDate": "2023-08-14",
-    "pricing": {
-      "currencyCode": "INR",
-      "ListPrice": 599.75,
-      "MSRP": 2399,
-      "WholesalePrice": 419.82
     }
   },
   {
@@ -4257,17 +4202,6 @@
     }
   },
   {
-    "productTitle": "Star Trucker",
-    "productId": "9MT19Q3CRMQZ",
-    "releaseDate": "2024-09-03",
-    "pricing": {
-      "currencyCode": "INR",
-      "ListPrice": 1349,
-      "MSRP": 1349,
-      "WholesalePrice": 944.3
-    }
-  },
-  {
     "productTitle": "Star Wars Outlaws",
     "productId": "9P1P7DWHBDBD",
     "releaseDate": "2026-07-21",
@@ -4796,6 +4730,17 @@
     }
   },
   {
+    "productTitle": "The Outlast Trials",
+    "productId": "9NR13RF1V2WV",
+    "releaseDate": "2024-03-05",
+    "pricing": {
+      "currencyCode": "INR",
+      "ListPrice": 2449,
+      "MSRP": 2449,
+      "WholesalePrice": 1452.8
+    }
+  },
+  {
     "productTitle": "The Planet Crafter",
     "productId": "9N072VV7MFK7",
     "releaseDate": "2026-07-21",
@@ -5013,17 +4958,6 @@
       "ListPrice": 454.65,
       "MSRP": 1299,
       "WholesalePrice": 269.7
-    }
-  },
-  {
-    "productTitle": "Totally Reliable Delivery Service",
-    "productId": "9NZG72SH3H4W",
-    "releaseDate": "2020-04-01",
-    "pricing": {
-      "currencyCode": "INR",
-      "ListPrice": 824,
-      "MSRP": 824,
-      "WholesalePrice": 576.8
     }
   },
   {
