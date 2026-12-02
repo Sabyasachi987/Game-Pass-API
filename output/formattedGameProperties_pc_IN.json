@@ -1644,9 +1644,9 @@
     "releaseDate": "2020-07-09",
     "pricing": {
       "currencyCode": "INR",
-      "ListPrice": 2499,
+      "ListPrice": 499.8,
       "MSRP": 2499,
-      "WholesalePrice": 1749.3
+      "WholesalePrice": 349.86
     }
   },
   {
@@ -1839,7 +1839,7 @@
   {
     "productTitle": "FINAL FANTASY VII REMAKE INTERGRADE",
     "productId": "9NRQVQ7ZRM7Z",
-    "releaseDate": "2026-01-22",
+    "releaseDate": "2026-01-21",
     "pricing": {
       "currencyCode": "INR",
       "ListPrice": 599.8,
@@ -5475,6 +5475,17 @@
       "ListPrice": 999,
       "MSRP": 999,
       "WholesalePrice": 699.3
+    }
+  },
+  {
+    "productTitle": "World of Tanks Blitz",
+    "productId": "9MWBFDRGH1SW",
+    "releaseDate": "2026-08-06",
+    "pricing": {
+      "currencyCode": "INR",
+      "ListPrice": 0,
+      "MSRP": 0,
+      "WholesalePrice": 0
     }
   },
   {
