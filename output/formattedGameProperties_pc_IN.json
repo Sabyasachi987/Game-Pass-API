@@ -33,6 +33,17 @@
     }
   },
   {
+    "productTitle": "A Game About Digging A Hole™ Together",
+    "productId": "9NB9DVK9HXVF",
+    "releaseDate": "2026-12-04",
+    "pricing": {
+      "currencyCode": "INR",
+      "ListPrice": 309,
+      "MSRP": 309,
+      "WholesalePrice": 216.31
+    }
+  },
+  {
     "productTitle": "Abiotic Factor",
     "productId": "9P4NV23Q6QC2",
     "releaseDate": "2025-07-22",
@@ -2013,14 +2024,14 @@
     }
   },
   {
-    "productTitle": "FreeStyle Football 2",
-    "productId": "9NL8MF491NRZ",
-    "releaseDate": "9998-12-30",
+    "productTitle": "FreeStyle Football 2 - Standard Edition",
+    "productId": "9N40V65R2R3R",
+    "releaseDate": "2026-12-03",
     "pricing": {
       "currencyCode": "INR",
-      "ListPrice": 0,
-      "MSRP": 0,
-      "WholesalePrice": null
+      "ListPrice": 2249,
+      "MSRP": 2249,
+      "WholesalePrice": 1574.31
     }
   },
   {
