@@ -1259,9 +1259,9 @@
     "releaseDate": "9998-12-30",
     "pricing": {
       "currencyCode": "INR",
-      "ListPrice": 893.2,
+      "ListPrice": 1624,
       "MSRP": 1624,
-      "WholesalePrice": 625.24
+      "WholesalePrice": 1136.8
     }
   },
   {
@@ -2370,9 +2370,9 @@
     "releaseDate": "2025-09-04",
     "pricing": {
       "currencyCode": "INR",
-      "ListPrice": 524.85,
+      "ListPrice": 3499,
       "MSRP": 3499,
-      "WholesalePrice": 367.39
+      "WholesalePrice": 2449.3
     }
   },
   {
@@ -3943,9 +3943,9 @@
     "releaseDate": "2023-11-02",
     "pricing": {
       "currencyCode": "INR",
-      "ListPrice": 249.9,
+      "ListPrice": 2499,
       "MSRP": 2499,
-      "WholesalePrice": 174.93
+      "WholesalePrice": 1749.31
     }
   },
   {
@@ -4730,6 +4730,17 @@
     }
   },
   {
+    "productTitle": "The Grinch 2: Saving Christmas",
+    "productId": "9NH5JM5SM6Z9",
+    "releaseDate": "2026-09-17",
+    "pricing": {
+      "currencyCode": "INR",
+      "ListPrice": 2999,
+      "MSRP": 2999,
+      "WholesalePrice": 2099.31
+    }
+  },
+  {
     "productTitle": "The Gunk",
     "productId": "9P008L2LS87F",
     "releaseDate": "2021-12-16",
@@ -4793,6 +4804,17 @@
       "ListPrice": 1100,
       "MSRP": 1100,
       "WholesalePrice": 770.01
+    }
+  },
+  {
+    "productTitle": "The Precinct",
+    "productId": "9MVJTC8JZ348",
+    "releaseDate": "2025-05-13",
+    "pricing": {
+      "currencyCode": "INR",
+      "ListPrice": 874,
+      "MSRP": 874,
+      "WholesalePrice": 611.8
     }
   },
   {
