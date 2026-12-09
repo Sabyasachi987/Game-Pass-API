@@ -4895,6 +4895,17 @@
     }
   },
   {
+    "productTitle": "There are No Ghosts at the Grand (Game Preview)",
+    "productId": "9P3K1NZWSGFS",
+    "releaseDate": "9998-12-30",
+    "pricing": {
+      "currencyCode": "INR",
+      "ListPrice": 1799,
+      "MSRP": 1799,
+      "WholesalePrice": 1259.31
+    }
+  },
+  {
     "productTitle": "Thronefall",
     "productId": "9NWWL1CBWFCG",
     "releaseDate": "2026-11-11",
@@ -5337,7 +5348,7 @@
   {
     "productTitle": "Warhammer 40,000: Space Marine 2",
     "productId": "9N9PCZWHVP2L",
-    "releaseDate": "2024-09-09",
+    "releaseDate": "2024-09-08",
     "pricing": {
       "currencyCode": "INR",
       "ListPrice": 4799,
