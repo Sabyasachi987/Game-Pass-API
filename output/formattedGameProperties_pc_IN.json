@@ -486,7 +486,7 @@
   {
     "productTitle": "ASTRONEER",
     "productId": "9NBLGGH43KZB",
-    "releaseDate": "2019-02-06",
+    "releaseDate": "2019-02-05",
     "pricing": {
       "currencyCode": "INR",
       "ListPrice": 1499,
@@ -635,6 +635,39 @@
       "ListPrice": 999,
       "MSRP": 999,
       "WholesalePrice": 699.31
+    }
+  },
+  {
+    "productTitle": "BioShock 2: Legacy Edition",
+    "productId": "BP8T903FZL2X",
+    "releaseDate": "2016-09-16",
+    "pricing": {
+      "currencyCode": "INR",
+      "ListPrice": 1199,
+      "MSRP": 1199,
+      "WholesalePrice": 839.3
+    }
+  },
+  {
+    "productTitle": "BioShock Infinite: Legacy Edition",
+    "productId": "BTC8BR7V276X",
+    "releaseDate": "2016-09-16",
+    "pricing": {
+      "currencyCode": "INR",
+      "ListPrice": 1199,
+      "MSRP": 1199,
+      "WholesalePrice": 839.3
+    }
+  },
+  {
+    "productTitle": "BioShock: Legacy Edition",
+    "productId": "BNCBCS5RJWH7",
+    "releaseDate": "2016-09-16",
+    "pricing": {
+      "currencyCode": "INR",
+      "ListPrice": 1199,
+      "MSRP": 1199,
+      "WholesalePrice": 839.3
     }
   },
   {
@@ -4339,9 +4372,9 @@
     "releaseDate": "9998-12-30",
     "pricing": {
       "currencyCode": "INR",
-      "ListPrice": 2249,
+      "ListPrice": 1124.5,
       "MSRP": 2249,
-      "WholesalePrice": 1574.31
+      "WholesalePrice": 787.15
     }
   },
   {
