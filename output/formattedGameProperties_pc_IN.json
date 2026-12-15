@@ -1441,6 +1441,17 @@
     }
   },
   {
+    "productTitle": "Doki Doki Literature Club Plus!",
+    "productId": "9MWQ4NQ5WX37",
+    "releaseDate": "2021-06-30",
+    "pricing": {
+      "currencyCode": "INR",
+      "ListPrice": 972.31,
+      "MSRP": 972.31,
+      "WholesalePrice": 576.8
+    }
+  },
+  {
     "productTitle": "Dome Keeper",
     "productId": "9P8XKV2D5DZ5",
     "releaseDate": "2025-12-09",
@@ -2238,9 +2249,9 @@
     "releaseDate": "9998-12-30",
     "pricing": {
       "currencyCode": "INR",
-      "ListPrice": 1089,
+      "ListPrice": 816.75,
       "MSRP": 1089,
-      "WholesalePrice": 762.31
+      "WholesalePrice": 571.73
     }
   },
   {
@@ -3492,9 +3503,9 @@
     "releaseDate": "2024-01-19",
     "pricing": {
       "currencyCode": "INR",
-      "ListPrice": 1624,
+      "ListPrice": 1136.8,
       "MSRP": 1624,
-      "WholesalePrice": 1136.8
+      "WholesalePrice": 795.76
     }
   },
   {
@@ -5274,9 +5285,9 @@
     "releaseDate": "2026-04-23",
     "pricing": {
       "currencyCode": "INR",
-      "ListPrice": 1119,
+      "ListPrice": 783.3,
       "MSRP": 1119,
-      "WholesalePrice": 783.31
+      "WholesalePrice": 548.31
     }
   },
   {
