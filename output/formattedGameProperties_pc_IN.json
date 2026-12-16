@@ -22,17 +22,6 @@
     }
   },
   {
-    "productTitle": "A Game About Digging A Hole™",
-    "productId": "9NGLST31DG26",
-    "releaseDate": "2025-12-09",
-    "pricing": {
-      "currencyCode": "INR",
-      "ListPrice": 134.5,
-      "MSRP": 269,
-      "WholesalePrice": 94.15
-    }
-  },
-  {
     "productTitle": "A Game About Digging A Hole™ Together",
     "productId": "9NB9DVK9HXVF",
     "releaseDate": "2026-12-04",
@@ -1034,17 +1023,6 @@
     }
   },
   {
-    "productTitle": "Clone Drone in the Danger Zone",
-    "productId": "9NKHKBQJSSC3",
-    "releaseDate": "2023-11-08",
-    "pricing": {
-      "currencyCode": "INR",
-      "ListPrice": 1296.81,
-      "MSRP": 1296.81,
-      "WholesalePrice": 769.3
-    }
-  },
-  {
     "productTitle": "CloverPit",
     "productId": "9P8V7HR160B4",
     "releaseDate": "2025-11-20",
@@ -1160,9 +1138,9 @@
     "releaseDate": "2025-11-19",
     "pricing": {
       "currencyCode": "INR",
-      "ListPrice": 4399,
+      "ListPrice": 2639.4,
       "MSRP": 4399,
-      "WholesalePrice": 3079.31
+      "WholesalePrice": 1847.58
     }
   },
   {
@@ -1988,17 +1966,6 @@
       "ListPrice": 1499,
       "MSRP": 1499,
       "WholesalePrice": 1049.31
-    }
-  },
-  {
-    "productTitle": "For The King II",
-    "productId": "9NVC9KWJVLT0",
-    "releaseDate": "2024-12-12",
-    "pricing": {
-      "currencyCode": "INR",
-      "ListPrice": 1229,
-      "MSRP": 1229,
-      "WholesalePrice": 860.3
     }
   },
   {
@@ -2893,17 +2860,6 @@
     }
   },
   {
-    "productTitle": "Lost Records: Bloom & Rage",
-    "productId": "9N3F1LW9HC6C",
-    "releaseDate": "2025-02-18",
-    "pricing": {
-      "currencyCode": "INR",
-      "ListPrice": 1674,
-      "MSRP": 1674,
-      "WholesalePrice": 1171.8
-    }
-  },
-  {
     "productTitle": "Luna Abyss",
     "productId": "9PLBH9J0XGR8",
     "releaseDate": "2026-05-21",
@@ -3176,17 +3132,6 @@
       "ListPrice": 0,
       "MSRP": 0,
       "WholesalePrice": null
-    }
-  },
-  {
-    "productTitle": "Monster Sanctuary (Windows Version)",
-    "productId": "9PBWWQGXVMKC",
-    "releaseDate": "2020-12-07",
-    "pricing": {
-      "currencyCode": "INR",
-      "ListPrice": 374.75,
-      "MSRP": 1499,
-      "WholesalePrice": 262.32
     }
   },
   {
@@ -4474,17 +4419,6 @@
       "ListPrice": 874,
       "MSRP": 874,
       "WholesalePrice": 611.8
-    }
-  },
-  {
-    "productTitle": "Symphonia 𝄞",
-    "productId": "9NBLHDB0WLHZ",
-    "releaseDate": "2024-12-05",
-    "pricing": {
-      "currencyCode": "INR",
-      "ListPrice": 1099,
-      "MSRP": 1099,
-      "WholesalePrice": 769.3
     }
   },
   {
