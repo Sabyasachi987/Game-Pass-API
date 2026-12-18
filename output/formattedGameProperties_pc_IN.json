@@ -104,9 +104,9 @@
     "releaseDate": "2026-08-13",
     "pricing": {
       "currencyCode": "INR",
-      "ListPrice": 2099,
+      "ListPrice": 1679.2,
       "MSRP": 2099,
-      "WholesalePrice": 1245.17
+      "WholesalePrice": 996.13
     }
   },
   {
@@ -1963,9 +1963,9 @@
     "releaseDate": "2026-11-10",
     "pricing": {
       "currencyCode": "INR",
-      "ListPrice": 4499,
+      "ListPrice": 3599.2,
       "MSRP": 4499,
-      "WholesalePrice": 3149.31
+      "WholesalePrice": 2519.44
     }
   },
   {
@@ -1974,9 +1974,9 @@
     "releaseDate": "2026-11-10",
     "pricing": {
       "currencyCode": "INR",
-      "ListPrice": 4499,
+      "ListPrice": 3599.2,
       "MSRP": 4499,
-      "WholesalePrice": 3149.31
+      "WholesalePrice": 2519.44
     }
   },
   {
@@ -2392,9 +2392,9 @@
     "releaseDate": "2026-12-01",
     "pricing": {
       "currencyCode": "INR",
-      "ListPrice": 1911.65,
+      "ListPrice": 2249,
       "MSRP": 2249,
-      "WholesalePrice": 1338.16
+      "WholesalePrice": 1574.31
     }
   },
   {
@@ -2744,9 +2744,9 @@
     "releaseDate": "2023-11-28",
     "pricing": {
       "currencyCode": "INR",
-      "ListPrice": 674.75,
+      "ListPrice": 2699,
       "MSRP": 2699,
-      "WholesalePrice": 400.27
+      "WholesalePrice": 1601.11
     }
   },
   {
@@ -2766,9 +2766,9 @@
     "releaseDate": "2019-08-22",
     "pricing": {
       "currencyCode": "INR",
-      "ListPrice": 104.85,
+      "ListPrice": 699,
       "MSRP": 699,
-      "WholesalePrice": 73.39
+      "WholesalePrice": 489.3
     }
   },
   {
@@ -3283,9 +3283,9 @@
     "releaseDate": "2023-03-21",
     "pricing": {
       "currencyCode": "INR",
-      "ListPrice": 870,
+      "ListPrice": 5800,
       "MSRP": 5800,
-      "WholesalePrice": 609
+      "WholesalePrice": 4060
     }
   },
   {
@@ -3294,9 +3294,9 @@
     "releaseDate": "2022-09-15",
     "pricing": {
       "currencyCode": "INR",
-      "ListPrice": 599.8,
+      "ListPrice": 2999,
       "MSRP": 2999,
-      "WholesalePrice": 419.86
+      "WholesalePrice": 2099.3
     }
   },
   {
@@ -3426,9 +3426,9 @@
     "releaseDate": "2020-04-02",
     "pricing": {
       "currencyCode": "INR",
-      "ListPrice": 659.67,
+      "ListPrice": 1999,
       "MSRP": 1999,
-      "WholesalePrice": 461.76
+      "WholesalePrice": 1399.3
     }
   },
   {
@@ -4273,9 +4273,9 @@
     "releaseDate": "2024-04-11",
     "pricing": {
       "currencyCode": "INR",
-      "ListPrice": 832.75,
+      "ListPrice": 3331,
       "MSRP": 3331,
-      "WholesalePrice": 582.92
+      "WholesalePrice": 2331.7
     }
   },
   {
@@ -4331,6 +4331,17 @@
       "ListPrice": 1739.5,
       "MSRP": 3479,
       "WholesalePrice": 1217.65
+    }
+  },
+  {
+    "productTitle": "Starfield: Shattered Space",
+    "productId": "9N77PDNB7CWZ",
+    "releaseDate": "2024-09-30",
+    "pricing": {
+      "currencyCode": "INR",
+      "ListPrice": 1389,
+      "MSRP": 1389,
+      "WholesalePrice": 972.31
     }
   },
   {
@@ -5549,9 +5560,9 @@
     "releaseDate": "2019-06-09",
     "pricing": {
       "currencyCode": "INR",
-      "ListPrice": 669.6,
+      "ListPrice": 1674,
       "MSRP": 1674,
-      "WholesalePrice": 468.72
+      "WholesalePrice": 1171.8
     }
   },
   {
