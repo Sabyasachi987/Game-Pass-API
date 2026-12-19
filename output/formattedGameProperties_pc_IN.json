@@ -167,7 +167,7 @@
   {
     "productTitle": "Aniimo",
     "productId": "9PK8PHLCQDF6",
-    "releaseDate": "9998-12-30",
+    "releaseDate": "2026-09-16",
     "pricing": {
       "currencyCode": "INR",
       "ListPrice": 0,
@@ -3591,9 +3591,9 @@
     "releaseDate": "2026-03-05",
     "pricing": {
       "currencyCode": "INR",
-      "ListPrice": 974.35,
+      "ListPrice": 1499,
       "MSRP": 1499,
-      "WholesalePrice": 682.05
+      "WholesalePrice": 1049.31
     }
   },
   {
@@ -4372,9 +4372,9 @@
     "releaseDate": "9998-12-30",
     "pricing": {
       "currencyCode": "INR",
-      "ListPrice": 1124.5,
+      "ListPrice": 2249,
       "MSRP": 2249,
-      "WholesalePrice": 787.15
+      "WholesalePrice": 1574.31
     }
   },
   {
