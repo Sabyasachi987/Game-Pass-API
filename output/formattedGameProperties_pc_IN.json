@@ -2546,9 +2546,9 @@
     "releaseDate": "2025-09-04",
     "pricing": {
       "currencyCode": "INR",
-      "ListPrice": 880,
+      "ListPrice": 660,
       "MSRP": 880,
-      "WholesalePrice": 616
+      "WholesalePrice": 462
     }
   },
   {
@@ -2557,9 +2557,9 @@
     "releaseDate": "2018-09-25",
     "pricing": {
       "currencyCode": "INR",
-      "ListPrice": 974,
+      "ListPrice": 487,
       "MSRP": 974,
-      "WholesalePrice": 577.8
+      "WholesalePrice": 288.9
     }
   },
   {
@@ -3613,9 +3613,9 @@
     "releaseDate": "2025-10-23",
     "pricing": {
       "currencyCode": "INR",
-      "ListPrice": 1000,
+      "ListPrice": 750,
       "MSRP": 1000,
-      "WholesalePrice": 700.01
+      "WholesalePrice": 525
     }
   },
   {
