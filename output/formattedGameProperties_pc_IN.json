@@ -3217,9 +3217,9 @@
     "releaseDate": "2026-10-29",
     "pricing": {
       "currencyCode": "INR",
-      "ListPrice": 491.2,
+      "ListPrice": 614,
       "MSRP": 614,
-      "WholesalePrice": 343.84
+      "WholesalePrice": 429.81
     }
   },
   {
@@ -4482,9 +4482,9 @@
     "releaseDate": "9998-12-30",
     "pricing": {
       "currencyCode": "INR",
-      "ListPrice": 509.15,
+      "ListPrice": 599,
       "MSRP": 599,
-      "WholesalePrice": 356.41
+      "WholesalePrice": 419.31
     }
   },
   {
