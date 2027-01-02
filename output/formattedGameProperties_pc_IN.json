@@ -16,9 +16,9 @@
     "releaseDate": "2026-11-12",
     "pricing": {
       "currencyCode": "INR",
-      "ListPrice": 299.5,
+      "ListPrice": 599,
       "MSRP": 599,
-      "WholesalePrice": 209.65
+      "WholesalePrice": 419.31
     }
   },
   {
@@ -250,17 +250,6 @@
       "ListPrice": 1899,
       "MSRP": 1899,
       "WholesalePrice": 1329.3
-    }
-  },
-  {
-    "productTitle": "Arkheron (Game Preview)",
-    "productId": "9NFZHXPSB473",
-    "releaseDate": "2026-11-27",
-    "pricing": {
-      "currencyCode": "INR",
-      "ListPrice": 1299,
-      "MSRP": 1299,
-      "WholesalePrice": 909.31
     }
   },
   {
@@ -789,17 +778,6 @@
       "ListPrice": 0,
       "MSRP": 0,
       "WholesalePrice": 0
-    }
-  },
-  {
-    "productTitle": "Brews & Bastards",
-    "productId": "9PPR10S4JNLV",
-    "releaseDate": "2025-09-21",
-    "pricing": {
-      "currencyCode": "INR",
-      "ListPrice": 724,
-      "MSRP": 724,
-      "WholesalePrice": 506.8
     }
   },
   {
@@ -1848,17 +1826,6 @@
     }
   },
   {
-    "productTitle": "FINAL FANTASY",
-    "productId": "9P20JCF7BV93",
-    "releaseDate": "2024-09-26",
-    "pricing": {
-      "currencyCode": "INR",
-      "ListPrice": 599.4,
-      "MSRP": 999,
-      "WholesalePrice": 355.57
-    }
-  },
-  {
     "productTitle": "FINAL FANTASY II",
     "productId": "9P8S1MN4066K",
     "releaseDate": "2024-09-26",
@@ -2574,17 +2541,6 @@
     }
   },
   {
-    "productTitle": "House Flipper",
-    "productId": "9NBFGKQLMV33",
-    "releaseDate": "2020-02-26",
-    "pricing": {
-      "currencyCode": "INR",
-      "ListPrice": 1385.31,
-      "MSRP": 1385.31,
-      "WholesalePrice": 821.8
-    }
-  },
-  {
     "productTitle": "Human Fall Flat",
     "productId": "BSMZH25V6V46",
     "releaseDate": "2017-05-12",
@@ -2802,17 +2758,6 @@
       "ListPrice": 0,
       "MSRP": 0,
       "WholesalePrice": null
-    }
-  },
-  {
-    "productTitle": "Legend of Mana",
-    "productId": "9P2S2QVRB97N",
-    "releaseDate": "2024-09-26",
-    "pricing": {
-      "currencyCode": "INR",
-      "ListPrice": 873.95,
-      "MSRP": 2497,
-      "WholesalePrice": 518.44
     }
   },
   {
@@ -3297,17 +3242,6 @@
       "ListPrice": 2999,
       "MSRP": 2999,
       "WholesalePrice": 2099.3
-    }
-  },
-  {
-    "productTitle": "Nickelodeon All-Star Brawl 2",
-    "productId": "9PN0LC4CNLPT",
-    "releaseDate": "2023-11-14",
-    "pricing": {
-      "currencyCode": "INR",
-      "ListPrice": 2724,
-      "MSRP": 2724,
-      "WholesalePrice": 1906.8
     }
   },
   {
@@ -4911,9 +4845,9 @@
     "releaseDate": "2024-12-04",
     "pricing": {
       "currencyCode": "INR",
-      "ListPrice": 569.7,
+      "ListPrice": 1899,
       "MSRP": 1899,
-      "WholesalePrice": 398.79
+      "WholesalePrice": 1329.3
     }
   },
   {
@@ -5137,17 +5071,6 @@
     }
   },
   {
-    "productTitle": "TRIALS of MANA",
-    "productId": "9NHMR19TS1M0",
-    "releaseDate": "2024-09-26",
-    "pricing": {
-      "currencyCode": "INR",
-      "ListPrice": 899.7,
-      "MSRP": 2999,
-      "WholesalePrice": 533.72
-    }
-  },
-  {
     "productTitle": "Trials Rising",
     "productId": "9N3F9256SF8K",
     "releaseDate": "2019-02-26",
@@ -5277,17 +5200,6 @@
       "ListPrice": 1499,
       "MSRP": 1499,
       "WholesalePrice": 889.24
-    }
-  },
-  {
-    "productTitle": "Visions of Mana",
-    "productId": "9NJ5WV40PD08",
-    "releaseDate": "2024-09-30",
-    "pricing": {
-      "currencyCode": "INR",
-      "ListPrice": 1599.6,
-      "MSRP": 3999,
-      "WholesalePrice": 948.91
     }
   },
   {
